@@ -50,7 +50,7 @@ for key, value in d.items():
 
 # 05 First Non-Repeating Character
 # Find the first character that appears exactly once in a string. Search from left to right; treat uppercase and lowercase as different and include spaces. If none exists, print None.
-str = input("Enter a string: ")
+'''str = input("Enter a string: ")
 d = {}
 for ch in str:
     if ch in d:
@@ -62,4 +62,4 @@ for ch in str:
         print(ch)
         break
 else:
-    print(None)
+    print(None)'''
