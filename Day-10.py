@@ -40,7 +40,7 @@ else:
 
 # 04 Longest Common Prefix
 # Given a non-empty list of strings, print the longest prefix shared by every string. Case matters. Print None if there is no common prefix.
-str = input("Enter strings: ")
+'''str = input("Enter strings: ")
 words = [word.strip() for word in str.split(",")]
 prefix = words[0]
 for word in words[1:]:
@@ -49,7 +49,7 @@ for word in words[1:]:
 if prefix == "":
     print(None)
 else:
-    print(prefix)
+    print(prefix)'''
 
 # 05 Longest Substring Without Repeating Characters
 # Given a string, print its longest contiguous substring containing no repeated characters. Case and spaces matter. Break ties by earliest starting index. Print None for empty input.
